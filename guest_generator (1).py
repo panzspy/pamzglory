@@ -1,7 +1,7 @@
-__developer__ = "Riduanul Islam"
-__developer_id__ = "RiduanCodex"
-__brand__ = "SHANTO CODEX"
-__project__ = "SHANTO CODEX"
+__developer__ = "PANZ X TEAM"
+__developer_id__ = "PanzXteam"
+__brand__ = "PANZX TECH"
+__project__ = "PANZX TECH"
 
 import ast
 import asyncio
