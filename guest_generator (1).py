@@ -37,8 +37,8 @@ except ImportError:
 sys.dont_write_bytecode = True
 urllib3.disable_warnings()
 
-DEVELOPER_NAME = "Riduanul Islam"
-BRAND_NAME = "SHANTO CODEX"
+DEVELOPER_NAME = "PANZ X TEAM"
+BRAND_NAME = "PANZ XTEAM"
 TARGET_GEN_COUNT = 4
 GEN_THREADS = 1
 REGISTER_INTERVAL = 3.0
